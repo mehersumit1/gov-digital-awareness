@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital India Awareness Portal – Home</title>
+  <meta name="description" content="Learn about India's government digital services: DigiLocker, UMANG, Aadhaar, and more." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇮🇳</text></svg>" />
+</head>
+<body>
+
+<!-- ═══ TRICOLOR BAR ═══════════════════════════ -->
+<div class="tricolor-bar"></div>
+
+<!-- ═══ NAVBAR ════════════════════════════════ -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-emblem">🪷</div>
+      <div class="nav-brand-text">
+        <strong>Digital India</strong>
+        <small>Awareness Portal</small>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Digital India</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="guide.html">Step-by-Step Guide</a></li>
+      <li><a href="contact.html" class="nav-cta-btn">Feedback</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" role="button" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav-overlay" id="mobileNav">
+  <a href="index.html">🏠 Home</a>
+  <a href="about.html">ℹ️ About Digital India</a>
+  <a href="services.html">🛠️ Services</a>
+  <a href="guide.html">📋 Step-by-Step Guide</a>
+  <a href="contact.html" class="mob-cta">💬 Give Feedback</a>
+</div>
+
+<!-- ═══ HERO ══════════════════════════════════ -->
+<section class="hero">
+  <!-- Ashoka Chakra SVG watermark -->
+  <svg class="hero-chakra" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="96" stroke="white" stroke-width="3"/>
+    <circle cx="100" cy="100" r="10" fill="white"/>
+    <!-- 24 spokes -->
+    <g stroke="white" stroke-width="2">
+      <line x1="100" y1="10" x2="100" y2="90"/><line x1="100" y1="110" x2="100" y2="190"/>
+      <line x1="10" y1="100" x2="90" y2="100"/><line x1="110" y1="100" x2="190" y2="100"/>
+      <line x1="24.6" y1="24.6" x2="82.3" y2="82.3"/><line x1="117.7" y1="117.7" x2="175.4" y2="175.4"/>
+      <line x1="175.4" y1="24.6" x2="117.7" y2="82.3"/><line x1="82.3" y1="117.7" x2="24.6" y2="175.4"/>
+      <line x1="55" y1="10.6" x2="73.3" y2="86.5"/><line x1="126.7" y1="113.5" x2="145" y2="189.4"/>
+      <line x1="10.6" y1="55" x2="86.5" y2="73.3"/><line x1="113.5" y1="126.7" x2="189.4" y2="145"/>
+      <line x1="145" y1="10.6" x2="126.7" y2="86.5"/><line x1="73.3" y1="113.5" x2="55" y2="189.4"/>
+      <line x1="189.4" y1="55" x2="113.5" y2="73.3"/><line x1="86.5" y1="126.7" x2="10.6" y2="145"/>
+      <line x1="24.6" y1="175.4" x2="82.3" y2="117.7"/><line x1="117.7" y1="82.3" x2="175.4" y2="24.6"/>
+      <line x1="24.6" y1="24.6" x2="82.3" y2="82.3"/><line x1="117.7" y1="117.7" x2="175.4" y2="175.4"/>
+    </g>
+  </svg>
+  <div class="hero-grid-overlay"></div>
+  <div class="hero-inner">
+    <!-- Left Content -->
+    <div>
+      <div class="hero-eyebrow">🇮🇳 Government of India – Digital Initiative</div>
+      <h1 class="hero-title">India's Digital Future <br><span class="accent">Starts with You</span></h1>
+      <p class="hero-sub">Empowering every Indian citizen with seamless access to government services, documents, and benefits — anytime, anywhere, on any device.</p>
+      <div class="hero-actions">
+        <a href="services.html" class="btn-primary">Explore Services &rarr;</a>
+        <a href="guide.html" class="btn-ghost">📖 How to Use</a>
+      </div>
+    </div>
+    <!-- Right: Floating Service Cards -->
+    <div class="hero-cards">
+      <div class="hero-service-card">
+        <div class="hsc-icon" style="background:rgba(255,107,26,0.2);">📁</div>
+        <div class="hsc-text">
+          <strong>DigiLocker</strong>
+          <span>Store official documents digitally</span>
+        </div>
+        <span class="hsc-badge">130 Cr+ Users</span>
+      </div>
+      <div class="hero-service-card">
+        <div class="hsc-icon" style="background:rgba(26,106,224,0.2);">📱</div>
+        <div class="hsc-text">
+          <strong>UMANG App</strong>
+          <span>800+ government services in one app</span>
+        </div>
+        <span class="hsc-badge">Free</span>
+      </div>
+      <div class="hero-service-card">
+        <div class="hsc-icon" style="background:rgba(10,122,60,0.2);">🪪</div>
+        <div class="hsc-text">
+          <strong>Aadhaar Services</strong>
+          <span>Update, verify &amp; link Aadhaar</span>
+        </div>
+        <span class="hsc-badge">99% Coverage</span>
+      </div>
+      <div class="hero-service-card">
+        <div class="hsc-icon" style="background:rgba(200,146,42,0.2);">💳</div>
+        <div class="hsc-text">
+          <strong>UPI / BHIM</strong>
+          <span>Instant secure digital payments</span>
+        </div>
+        <span class="hsc-badge">₹200 Trillion+</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS ══════════════════════════════════ -->
+<section class="stats-strip">
+  <div class="stats-inner">
+    <div class="stat-card s1 reveal">
+      <span class="stat-icon">👤</span>
+      <span class="stat-num" data-count="130" data-suffix=" Cr+">0</span>
+      <span class="stat-label">DigiLocker Registered Users</span>
+    </div>
+    <div class="stat-card s2 reveal">
+      <span class="stat-icon">📄</span>
+      <span class="stat-num" data-count="6.5" data-suffix=" Bn+" data-prefix="">0</span>
+      <span class="stat-label">Documents Issued Digitally</span>
+    </div>
+    <div class="stat-card s3 reveal">
+      <span class="stat-icon">📱</span>
+      <span class="stat-num" data-count="800" data-suffix="+">0</span>
+      <span class="stat-label">Services on UMANG App</span>
+    </div>
+    <div class="stat-card s4 reveal">
+      <span class="stat-icon">🌐</span>
+      <span class="stat-num" data-count="99" data-suffix="%">0</span>
+      <span class="stat-label">Aadhaar Population Coverage</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT PREVIEW ══════════════════════════ -->
+<section class="section bg-off">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">What is Digital India?</div>
+      <h2 class="section-title">Transforming India into a <span class="hl">Knowledge Economy</span></h2>
+      <p class="section-desc">Launched in 2015, Digital India is the Government of India's flagship programme to transform the country into a digitally empowered society — providing paperless, presenceless, cashless services to every citizen.</p>
+    </div>
+    <div class="pillars-grid">
+      <div class="pillar-card reveal">
+        <span class="p-ico">🌐</span>
+        <h3>Digital Infrastructure</h3>
+        <p>High-speed broadband for all, common service centres in every village, and mobile connectivity across India.</p>
+      </div>
+      <div class="pillar-card reveal">
+        <span class="p-ico">🏛️</span>
+        <h3>Digital Governance</h3>
+        <p>Online delivery of services reduces physical visits to government offices, saving citizens time and money.</p>
+      </div>
+      <div class="pillar-card reveal">
+        <span class="p-ico">📚</span>
+        <h3>Digital Literacy</h3>
+        <p>Training citizens — especially in rural areas — to use digital platforms for daily government interactions.</p>
+      </div>
+      <div class="pillar-card reveal">
+        <span class="p-ico">🔒</span>
+        <h3>Data Security</h3>
+        <p>Secure, encrypted systems protecting citizens' personal information and digital identity at all times.</p>
+      </div>
+      <div class="pillar-card reveal">
+        <span class="p-ico">💰</span>
+        <h3>Financial Inclusion</h3>
+        <p>UPI, Jan Dhan, BHIM and other digital payment tools bring banking to every corner of India.</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:44px;">
+      <a href="about.html" class="btn-blue">Learn More About Digital India &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FEATURED SERVICES ══════════════════════ -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">Key Platforms</div>
+      <h2 class="section-title">Popular Government <span class="hl-s">Digital Services</span></h2>
+      <p class="section-desc">Discover the major platforms that make accessing government services faster and simpler for every Indian citizen.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card c-saffron reveal">
+        <div class="svc-ico ico-saffron">📁</div>
+        <h3>DigiLocker</h3>
+        <p>A secure cloud platform to store, share and verify government-issued documents including Aadhaar, PAN, driving licence, mark sheets, and more — completely paperless.</p>
+        <div class="svc-tags"><span class="tag">Free</span><span class="tag">Cloud Storage</span><span class="tag">Official Docs</span></div>
+        <a href="services.html" class="svc-link">Explore &rarr;</a>
+      </div>
+      <div class="svc-card c-navy reveal">
+        <div class="svc-ico ico-navy">📱</div>
+        <h3>UMANG App</h3>
+        <p>Unified Mobile Application for New-age Governance — access to 800+ central and state government services from a single mobile app, in multiple Indian languages.</p>
+        <div class="svc-tags"><span class="tag">iOS &amp; Android</span><span class="tag">800+ Services</span></div>
+        <a href="services.html" class="svc-link">Explore &rarr;</a>
+      </div>
+      <div class="svc-card c-green reveal">
+        <div class="svc-ico ico-green">🪪</div>
+        <h3>Aadhaar Services</h3>
+        <p>Update your address, download e-Aadhaar, check update status, and link Aadhaar to various services securely through the UIDAI online portal.</p>
+        <div class="svc-tags"><span class="tag">UIDAI Portal</span><span class="tag">Self-Service</span></div>
+        <a href="services.html" class="svc-link">Explore &rarr;</a>
+      </div>
+      <div class="svc-card c-saffron reveal">
+        <div class="svc-ico ico-gold">💳</div>
+        <h3>Online Bill Payment</h3>
+        <p>Pay electricity, water, gas, property tax and other utility bills easily through BBPS (Bharat Bill Payment System) and state government portals.</p>
+        <div class="svc-tags"><span class="tag">BBPS</span><span class="tag">Instant</span><span class="tag">Receipts</span></div>
+        <a href="services.html" class="svc-link">Explore &rarr;</a>
+      </div>
+      <div class="svc-card c-navy reveal">
+        <div class="svc-ico ico-navy">📜</div>
+        <h3>Online Certificates</h3>
+        <p>Apply for income, caste, birth, domicile and other certificates online via state e-Seva portals — no more standing in queues at government offices.</p>
+        <div class="svc-tags"><span class="tag">e-Seva</span><span class="tag">State Portals</span></div>
+        <a href="services.html" class="svc-link">Explore &rarr;</a>
+      </div>
+      <div class="svc-card c-green reveal">
+        <div class="svc-ico ico-green">🏥</div>
+        <h3>e-Health Services</h3>
+        <p>Ayushman Bharat Digital Mission, ABHA health ID, book OPD appointments online at government hospitals, and access health records digitally.</p>
+        <div class="svc-tags"><span class="tag">ABDM</span><span class="tag">ABHA ID</span><span class="tag">Hospitals</span></div>
+        <a href="services.html" class="svc-link">Explore &rarr;</a>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:44px;">
+      <a href="services.html" class="btn-primary">View All Services &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA BANNER ═════════════════════════════ -->
+<section class="section bg-navy">
+  <div class="section-inner">
+    <div class="mission-box">
+      <div>
+        <div class="section-tag blue-tag" style="background:rgba(255,255,255,0.15);color:rgba(255,255,255,0.9)">Our Mission</div>
+        <h3>Making Digital India<br>Accessible to All</h3>
+        <p>Millions of Indians still don't know how to use government digital platforms. Our portal bridges this gap with simple, step-by-step guidance in plain language.</p>
+        <br>
+        <a href="guide.html" class="btn-primary" style="margin-top:8px;">Start Learning Today &rarr;</a>
+      </div>
+      <div class="mission-stats">
+        <div class="m-stat">
+          <span class="m-stat-num">1.4 Bn</span>
+          <span class="m-stat-label">Indian citizens to be served digitally</span>
+        </div>
+        <div class="m-stat">
+          <span class="m-stat-num">6 Lakh+</span>
+          <span class="m-stat-label">Common Service Centres across India</span>
+        </div>
+        <div class="m-stat">
+          <span class="m-stat-num">₹200 Tr</span>
+          <span class="m-stat-label">Annual UPI transaction value</span>
+        </div>
+        <div class="m-stat">
+          <span class="m-stat-num">95%</span>
+          <span class="m-stat-label">Reduction in processing time via digital services</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ ════════════════════════════════════ -->
+<section class="section bg-off">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">Got Questions?</div>
+      <h2 class="section-title">Frequently Asked <span class="hl">Questions</span></h2>
+      <p class="section-desc">Common questions about India's government digital services and platforms.</p>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-item reveal">
+        <div class="faq-q">What is DigiLocker and is it safe to use? <span class="faq-ico">+</span></div>
+        <div class="faq-a">DigiLocker is a Government of India initiative that provides a secure cloud-based platform for storage, sharing and verification of documents &amp; certificates. It is operated by the Ministry of Electronics &amp; IT and uses high-grade SSL encryption to keep your documents safe. Documents stored in DigiLocker are considered legally equivalent to physical copies.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">How do I create a DigiLocker account? <span class="faq-ico">+</span></div>
+        <div class="faq-a">Visit digilocker.gov.in or download the DigiLocker app. Click "Sign Up" and enter your Aadhaar-linked mobile number. You will receive an OTP. After verification, set a 6-digit security PIN and your account is ready. You can then start adding documents like your driving licence, PAN card, and mark sheets.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">What services are available on UMANG App? <span class="faq-ico">+</span></div>
+        <div class="faq-a">UMANG (Unified Mobile Application for New-age Governance) provides access to over 800 services from 200+ government departments. These include PF account services (EPFO), CBSE results, Aadhaar services, income tax filing, passport services, NREGA job card status, Kisan services, and many state government services — all in one app, in 13 Indian languages.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">Do I need Aadhaar to use most digital government services? <span class="faq-ico">+</span></div>
+        <div class="faq-a">Aadhaar is used as a primary digital identity for most government services in India. While not all services mandatorily require Aadhaar, having one significantly speeds up verification. You can use your Aadhaar for e-KYC, linking bank accounts, DigiLocker signup, PAN linking, direct benefit transfers, and many more services.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">Is online bill payment through government portals safe? <span class="faq-ico">+</span></div>
+        <div class="faq-a">Yes. The Bharat Bill Payment System (BBPS), operated by NPCI (National Payments Corporation of India), is a highly secure and interoperable platform for bill payments. All transactions are encrypted and you receive instant digital receipts. Always use official portals or authorised BBPS apps to make payments.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">How can I update my address in Aadhaar online? <span class="faq-ico">+</span></div>
+        <div class="faq-a">Visit myaadhaar.uidai.gov.in and log in with your Aadhaar number and OTP. Navigate to "Update Aadhaar" and select "Address Update". Upload a valid address proof document (electricity bill, rent agreement, bank passbook, etc.). Submit the request and you will get a service request number to track your update status.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-brand-logo">
+        <strong>🪷 Digital India</strong>
+        <small>Awareness Portal</small>
+      </div>
+      <p>An educational initiative to help Indian citizens understand and use government digital services effectively. This is an awareness website, not an official government portal.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Digital India</a>
+      <a href="services.html">Government Services</a>
+      <a href="guide.html">Step-by-Step Guide</a>
+      <a href="contact.html">Feedback</a>
+    </div>
+    <div class="footer-col">
+      <h5>Official Portals</h5>
+      <a href="https://www.india.gov.in" target="_blank" rel="noopener">India.gov.in</a>
+      <a href="https://digilocker.gov.in" target="_blank" rel="noopener">DigiLocker</a>
+      <a href="https://web.umang.gov.in" target="_blank" rel="noopener">UMANG App</a>
+      <a href="https://uidai.gov.in" target="_blank" rel="noopener">UIDAI – Aadhaar</a>
+      <a href="https://www.npci.org.in" target="_blank" rel="noopener">NPCI – UPI/BBPS</a>
+    </div>
+    <div class="footer-col">
+      <h5>More Services</h5>
+      <a href="https://incometax.gov.in" target="_blank" rel="noopener">Income Tax e-Filing</a>
+      <a href="https://passportindia.gov.in" target="_blank" rel="noopener">Passport Seva</a>
+      <a href="https://abdm.gov.in" target="_blank" rel="noopener">Ayushman Bharat DM</a>
+      <a href="https://epfindia.gov.in" target="_blank" rel="noopener">EPFO Services</a>
+      <a href="https://www.mygov.in" target="_blank" rel="noopener">MyGov India</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2025 Digital India Awareness Portal. Made with 🇮🇳 for every Indian citizen.</span>
+    <span>Disclaimer: This is an <a href="#">educational awareness site</a>, not an official government portal.</span>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>

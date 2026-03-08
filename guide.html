@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step-by-Step Guide – Digital India Awareness Portal</title>
+  <meta name="description" content="Learn how to use DigiLocker, UMANG, Aadhaar and other Indian government digital services with our step-by-step guides." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇮🇳</text></svg>" />
+  <style>
+    .guide-tab { font-family: var(--font-body); }
+    .warn-box {
+      background: #FFFBEA;
+      border: 1.5px solid #F6C000;
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: #7A5700;
+      display: flex;
+      gap: 10px;
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+    .warn-box .wi { font-size: 20px; flex-shrink: 0; }
+    /* Video placeholder */
+    .video-placeholder {
+      background: linear-gradient(135deg, var(--navy), #001a5e);
+      border-radius: var(--radius-md);
+      height: 180px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      gap: 10px;
+      margin-top: 16px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .video-placeholder:hover { opacity: 0.85; }
+    .play-btn {
+      width: 52px;
+      height: 52px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      border: 2px solid rgba(255,255,255,0.3);
+    }
+    .video-placeholder span { font-size: 13px; color: rgba(255,255,255,0.7); }
+    /* Quick tip strip */
+    .tip-strip {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .tip-item {
+      flex: 1;
+      min-width: 200px;
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      font-size: 13px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .tip-item .t-ico { font-size: 18px; flex-shrink: 0; }
+    .tip-item strong { display: block; font-size: 12px; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+    .tip-item span { color: var(--text-muted); line-height: 1.6; }
+    /* Comparison table */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .compare-table th {
+      background: var(--navy);
+      color: var(--white);
+      padding: 14px 20px;
+      text-align: left;
+      font-family: var(--font-display);
+      font-weight: 700;
+    }
+    .compare-table td { padding: 12px 20px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .compare-table tr:nth-child(even) td { background: var(--off-white); }
+    .compare-table tr:hover td { background: var(--navy-pale); }
+    .ck { color: var(--green); font-weight: 700; font-size: 16px; }
+    .cx { color: #E02020; font-weight: 700; font-size: 16px; }
+    /* Number badge */
+    .guide-panel-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .gph-badge {
+      background: linear-gradient(135deg, var(--saffron), var(--saffron-dark));
+      color: var(--white);
+      padding: 4px 14px;
+      border-radius: var(--radius-full);
+      font-size: 12px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+<div class="tricolor-bar"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-emblem">🪷</div>
+      <div class="nav-brand-text">
+        <strong>Digital India</strong>
+        <small>Awareness Portal</small>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Digital India</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="guide.html" class="active">Step-by-Step Guide</a></li>
+      <li><a href="contact.html" class="nav-cta-btn">Feedback</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav-overlay" id="mobileNav">
+  <a href="index.html">🏠 Home</a>
+  <a href="about.html">ℹ️ About Digital India</a>
+  <a href="services.html">🛠️ Services</a>
+  <a href="guide.html" class="active">📋 Step-by-Step Guide</a>
+  <a href="contact.html" class="mob-cta">💬 Give Feedback</a>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="ph-tag">📋 Beginner-Friendly Guides</div>
+    <h1>Step-by-Step Guides</h1>
+    <p>Simple, plain-language instructions to help every Indian citizen — from students to senior citizens — use government digital platforms with confidence.</p>
+  </div>
+</div>
+<div class="breadcrumb">
+  <div class="bc-inner"><a href="index.html">Home</a> › Step-by-Step Guide</div>
+</div>
+
+<!-- GUIDE SECTION -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">Interactive Guide</div>
+      <h2 class="section-title">Choose a <span class="hl">Platform</span> to Learn</h2>
+      <p class="section-desc">Select any government digital platform below to see its complete step-by-step usage guide.</p>
+    </div>
+
+    <!-- Tab Buttons -->
+    <div class="guide-tabs">
+      <button class="guide-tab active" data-target="tab-digilocker">📁 DigiLocker</button>
+      <button class="guide-tab" data-target="tab-umang">📱 UMANG App</button>
+      <button class="guide-tab" data-target="tab-aadhaar">🪪 Aadhaar Update</button>
+      <button class="guide-tab" data-target="tab-bills">💳 Bill Payment</button>
+      <button class="guide-tab" data-target="tab-itr">📊 ITR Filing</button>
+    </div>
+
+    <!-- ── TAB 1: DigiLocker ─────────────────── -->
+    <div class="guide-panel active" id="tab-digilocker">
+      <div class="warn-box">
+        <span class="wi">ℹ️</span>
+        <span><strong>Before you start:</strong> You need an Aadhaar card with a registered mobile number. Your mobile number must be active to receive OTPs.</span>
+      </div>
+      <div class="guide-layout">
+        <!-- Steps Column -->
+        <div>
+          <div class="guide-panel-header">
+            <h3 style="font-family:var(--font-display);font-size:20px;font-weight:800;color:var(--navy);">📁 How to Use DigiLocker</h3>
+            <span class="gph-badge">11 Steps</span>
+          </div>
+          <p class="guide-intro" style="font-size:14px;color:var(--text-muted);margin-bottom:24px;">DigiLocker is your personal secure digital wallet for official documents. Once set up, you can access Aadhaar, PAN, driving licence, and mark sheets from anywhere.</p>
+          <div class="steps-list">
+            <div class="step-row reveal">
+              <div class="step-num">1</div>
+              <div class="step-text">
+                <strong>Go to the Website or Download the App</strong>
+                <span>Visit <em>digilocker.gov.in</em> or download "DigiLocker" from Google Play Store or Apple App Store.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">2</div>
+              <div class="step-text">
+                <strong>Click "Sign Up"</strong>
+                <span>On the homepage, click the blue "Sign Up" button to begin creating your account.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">3</div>
+              <div class="step-text">
+                <strong>Enter Your Aadhaar-Linked Mobile Number</strong>
+                <span>Type the 10-digit mobile number that is registered with your Aadhaar card.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">4</div>
+              <div class="step-text">
+                <strong>Enter the OTP Received</strong>
+                <span>You will receive a 6-digit OTP on your mobile. Enter it within 10 minutes to verify your number.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">5</div>
+              <div class="step-text">
+                <strong>Enter Your Aadhaar Number</strong>
+                <span>Type your 12-digit Aadhaar number to link your DigiLocker account with your Aadhaar identity.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">6</div>
+              <div class="step-text">
+                <strong>Verify with Aadhaar OTP</strong>
+                <span>A second OTP will be sent via UIDAI to your Aadhaar-linked number. Enter it to verify.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">7</div>
+              <div class="step-text">
+                <strong>Set a 6-Digit Security PIN</strong>
+                <span>Choose a unique 6-digit PIN for your DigiLocker account. This will be your login password. Do not share it.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">8</div>
+              <div class="step-text">
+                <strong>Your Account is Ready!</strong>
+                <span>You will be taken to your DigiLocker dashboard. You now have 1 GB of free secure cloud storage.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">9</div>
+              <div class="step-text">
+                <strong>View Issued Documents (Aadhaar, PAN, Driving Licence)</strong>
+                <span>Click "Issued Documents" on the left menu. Documents auto-linked from UIDAI, MoRTH will appear here.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">10</div>
+              <div class="step-text">
+                <strong>Upload Your Own Documents</strong>
+                <span>Click "Uploaded Documents" and then "Upload Document" to add PDFs of your mark sheets, certificates, etc.</span>
+              </div>
+            </div>
+            <div class="step-row reveal">
+              <div class="step-num">11</div>
+              <div class="step-text">
+                <strong>Share Documents with Organisations</strong>
+                <span>Click the share icon next to any document to generate a secure sharing link or send directly to registered organisations.</span>
+              </div>
+            </div>
+          </div>
+          <div class="tip-strip">
+            <div class="tip-item">
+              <span class="t-ico">💡</span>
+              <div><strong>Pro Tip</strong><span>Your Driving Licence and RC Book from MoRTH are auto-available in DigiLocker — no need to upload them!</span></div>
+            </div>
+            <div class="tip-item">
+              <span class="t-ico">🔒</span>
+              <div><strong>Security</strong><span>Never share your DigiLocker PIN or OTPs with anyone. DigiLocker staff will never ask for them.</span></div>
+            </div>
+          </div>
+        </div>
+        <!-- Side Box -->
+        <div>
+          <div class="guide-side-box">
+            <h4>📋 What You'll Need</h4>
+            <div class="req-list">
+              <div class="req-item"><span class="req-icon">🪪</span> Aadhaar Card Number (12 digits)</div>
+              <div class="req-item"><span class="req-icon">📱</span> Aadhaar-linked Mobile Number (active)</div>
+              <div class="req-item"><span class="req-icon">🌐</span> Internet connection (mobile data or WiFi)</div>
+              <div class="req-item"><span class="req-icon">📧</span> Email ID (optional but recommended)</div>
+            </div>
+            <div class="tip-box">
+              <strong>🆓 100% Free:</strong> DigiLocker is completely free for all Indian citizens. You get 1 GB of free secure storage for your documents.
+            </div>
+            <div class="video-placeholder">
+              <div class="play-btn">▶</div>
+              <span>Tutorial video available at digilocker.gov.in</span>
+            </div>
+            <a href="https://digilocker.gov.in" target="_blank" class="official-link" style="display:flex;justify-content:center;margin-top:16px;">🔗 Open DigiLocker</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── TAB 2: UMANG ─────────────────────── -->
+    <div class="guide-panel" id="tab-umang">
+      <div class="warn-box">
+        <span class="wi">ℹ️</span>
+        <span><strong>Before you start:</strong> Download the UMANG app from Google Play Store or Apple App Store. Available for Android 5.0+ and iOS 10+.</span>
+      </div>
+      <div class="guide-layout">
+        <div>
+          <div class="guide-panel-header">
+            <h3 style="font-family:var(--font-display);font-size:20px;font-weight:800;color:var(--navy);">📱 How to Use UMANG App</h3>
+            <span class="gph-badge">9 Steps</span>
+          </div>
+          <p style="font-size:14px;color:var(--text-muted);margin-bottom:24px;">UMANG gives you access to 800+ government services in one app. From checking PF balance to paying taxes — it's all here.</p>
+          <div class="steps-list">
+            <div class="step-row reveal"><div class="step-num">1</div><div class="step-text"><strong>Download UMANG App</strong><span>Search "UMANG" on Google Play Store or Apple App Store and install the official app (by NeSL / MeitY).</span></div></div>
+            <div class="step-row reveal"><div class="step-num">2</div><div class="step-text"><strong>Open and Select Language</strong><span>Launch the app and select your preferred language from 13 available options including Hindi, Tamil, Telugu, Marathi, etc.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">3</div><div class="step-text"><strong>Register with Mobile Number</strong><span>Tap "Register" and enter your mobile number. An OTP will be sent to verify your number.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">4</div><div class="step-text"><strong>Set MPIN (4–6 digits)</strong><span>Create a secure MPIN for quick login. This is used every time you open the app. Do not share this with anyone.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">5</div><div class="step-text"><strong>Explore the Dashboard</strong><span>The home screen shows popular services. You can search for any service or browse by department category.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">6</div><div class="step-text"><strong>Check EPFO PF Balance</strong><span>Search "EPFO" → Select "Employee Centric Services" → Login with UAN and OTP → View PF balance and passbook.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">7</div><div class="step-text"><strong>Access Aadhaar Services</strong><span>Search "Aadhaar" in UMANG to download e-Aadhaar, check update status, or verify your Aadhaar card details.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">8</div><div class="step-text"><strong>Pay Bills (BBPS)</strong><span>Go to "BBPS" section to pay electricity, water, gas, and other utility bills. Select your state and service provider.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">9</div><div class="step-text"><strong>Track Application Status</strong><span>Use the "Track Application" feature within any department service to check the real-time status of your pending requests.</span></div></div>
+          </div>
+          <div class="tip-strip">
+            <div class="tip-item"><span class="t-ico">🔍</span><div><strong>Search Tip</strong><span>Use the search bar at the top to quickly find any service by name instead of browsing category by category.</span></div></div>
+            <div class="tip-item"><span class="t-ico">⭐</span><div><strong>Favourites</strong><span>Tap the star icon next to frequently used services to add them to your Favourites for quick access.</span></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="guide-side-box">
+            <h4>📋 What You'll Need</h4>
+            <div class="req-list">
+              <div class="req-item"><span class="req-icon">📱</span> Smartphone (Android 5.0+ or iOS 10+)</div>
+              <div class="req-item"><span class="req-icon">📲</span> Active mobile number for OTP</div>
+              <div class="req-item"><span class="req-icon">🌐</span> Internet connection</div>
+              <div class="req-item"><span class="req-icon">🆔</span> Department-specific IDs (UAN for EPFO, etc.)</div>
+            </div>
+            <div class="tip-box">
+              <strong>🌍 13 Languages:</strong> UMANG supports Hindi, English, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Gujarati, Odia, Punjabi, Assamese, and Urdu.
+            </div>
+            <a href="https://web.umang.gov.in" target="_blank" class="official-link" style="display:flex;justify-content:center;margin-top:16px;">🔗 Open UMANG Web</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── TAB 3: Aadhaar Update ──────────────── -->
+    <div class="guide-panel" id="tab-aadhaar">
+      <div class="warn-box">
+        <span class="wi">⚠️</span>
+        <span><strong>Important:</strong> For address update, you need a valid address proof document (electricity bill, bank passbook, rent agreement, etc.) in PDF or JPEG format (max 2MB).</span>
+      </div>
+      <div class="guide-layout">
+        <div>
+          <div class="guide-panel-header">
+            <h3 style="font-family:var(--font-display);font-size:20px;font-weight:800;color:var(--navy);">🪪 How to Update Aadhaar Online</h3>
+            <span class="gph-badge">8 Steps</span>
+          </div>
+          <div class="steps-list">
+            <div class="step-row reveal"><div class="step-num">1</div><div class="step-text"><strong>Visit myAadhaar Portal</strong><span>Go to <em>myaadhaar.uidai.gov.in</em> on your browser. Ensure you are on the official UIDAI website.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">2</div><div class="step-text"><strong>Click "Login"</strong><span>Enter your 12-digit Aadhaar number in the login box and complete the CAPTCHA verification.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">3</div><div class="step-text"><strong>Enter OTP</strong><span>Click "Send OTP". A 6-digit OTP will be sent to your registered mobile number. Enter it within 10 minutes.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">4</div><div class="step-text"><strong>Navigate to "Update Aadhaar"</strong><span>After login, click on "Update Aadhaar" from the dashboard menu to see available update options.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">5</div><div class="step-text"><strong>Select What to Update</strong><span>Choose from: Address, Name, Date of Birth, Gender, Mobile Number, or Email ID. Select one update type.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">6</div><div class="step-text"><strong>Fill in New Details</strong><span>Enter your correct, updated information carefully. Double-check spellings and numbers before proceeding.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">7</div><div class="step-text"><strong>Upload Supporting Document</strong><span>Upload a scanned copy (PDF or JPEG, max 2MB) of your valid address or identity proof document.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">8</div><div class="step-text"><strong>Submit and Track with URN</strong><span>Pay the ₹50 service charge (for demographic updates) and note your Update Request Number (URN) to track status.</span></div></div>
+          </div>
+          <div class="tip-strip">
+            <div class="tip-item"><span class="t-ico">🆓</span><div><strong>Free Updates</strong><span>Mobile number and email updates can be done for free at Aadhaar Seva Kendras. Online updates cost ₹50.</span></div></div>
+            <div class="tip-item"><span class="t-ico">📍</span><div><strong>Offline Option</strong><span>Visit your nearest Aadhaar Seva Kendra (find at uidai.gov.in) if you prefer to update in person.</span></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="guide-side-box">
+            <h4>📋 Valid Address Proofs</h4>
+            <div class="req-list">
+              <div class="req-item"><span class="req-icon">🏠</span> Electricity / Water / Gas Bill (not older than 3 months)</div>
+              <div class="req-item"><span class="req-icon">🏦</span> Bank / Post Office Passbook</div>
+              <div class="req-item"><span class="req-icon">📄</span> Ration Card</div>
+              <div class="req-item"><span class="req-icon">🔖</span> Voter ID Card</div>
+              <div class="req-item"><span class="req-icon">📮</span> Rent / Lease Agreement</div>
+              <div class="req-item"><span class="req-icon">🏛️</span> Government-issued domicile certificate</div>
+            </div>
+            <div class="tip-box">
+              <strong>💰 Service Fee:</strong> Demographic updates (name, address, DOB) cost ₹50 online. Mobile/email updates are free at Aadhaar centres.
+            </div>
+            <a href="https://myaadhaar.uidai.gov.in" target="_blank" class="official-link" style="display:flex;justify-content:center;margin-top:16px;">🔗 myAadhaar Portal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── TAB 4: Bill Payment ─────────────── -->
+    <div class="guide-panel" id="tab-bills">
+      <div class="guide-layout">
+        <div>
+          <div class="guide-panel-header">
+            <h3 style="font-family:var(--font-display);font-size:20px;font-weight:800;color:var(--navy);">💳 How to Pay Bills via BBPS</h3>
+            <span class="gph-badge">7 Steps</span>
+          </div>
+          <p style="font-size:14px;color:var(--text-muted);margin-bottom:24px;">BBPS (Bharat Bill Payment System) by NPCI lets you pay any utility bill through any authorised app or website — safely and instantly.</p>
+          <div class="steps-list">
+            <div class="step-row reveal"><div class="step-num">1</div><div class="step-text"><strong>Open Any BBPS-Enabled App</strong><span>Use PhonePe, Google Pay, Paytm, BHIM, or your bank's mobile app — all support BBPS bill payment.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">2</div><div class="step-text"><strong>Go to "Bill Payments" or "Recharge &amp; Bills"</strong><span>Look for the Bills/Recharge section on the home screen of your chosen app.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">3</div><div class="step-text"><strong>Select Bill Category</strong><span>Choose from: Electricity, Water, Gas, Landline, Broadband, DTH, Insurance, EMI, Property Tax, etc.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">4</div><div class="step-text"><strong>Select Your Service Provider</strong><span>Choose your state DISCOM (for electricity), or your water/gas board, or telecom company from the list.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">5</div><div class="step-text"><strong>Enter Consumer / Account Number</strong><span>Enter your consumer number or service connection number as it appears on your physical bill.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">6</div><div class="step-text"><strong>Verify Bill Amount</strong><span>The app will fetch your current bill amount automatically. Verify it matches your physical bill before paying.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">7</div><div class="step-text"><strong>Pay Using UPI, Card, or Net Banking</strong><span>Complete the payment. You will receive a digital receipt with a transaction reference number immediately.</span></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="guide-side-box">
+            <h4>📋 Payment Methods</h4>
+            <div class="req-list">
+              <div class="req-item"><span class="req-icon">📲</span> UPI (PhonePe, Google Pay, BHIM)</div>
+              <div class="req-item"><span class="req-icon">💳</span> Debit Card / Credit Card</div>
+              <div class="req-item"><span class="req-icon">🏦</span> Net Banking</div>
+              <div class="req-item"><span class="req-icon">💵</span> Cash at CSC / Bank Branch</div>
+              <div class="req-item"><span class="req-icon">🏪</span> Authorised BBPS agent outlets</div>
+            </div>
+            <div class="tip-box">
+              <strong>🧾 Save Your Receipt:</strong> Always screenshot or download the payment receipt. It serves as official proof of payment for any dispute.
+            </div>
+            <a href="https://www.npci.org.in/what-we-do/bharat-billpay" target="_blank" class="official-link" style="display:flex;justify-content:center;margin-top:16px;">🔗 BBPS Official Site</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── TAB 5: ITR Filing ───────────────── -->
+    <div class="guide-panel" id="tab-itr">
+      <div class="warn-box">
+        <span class="wi">📅</span>
+        <span><strong>Deadline Reminder:</strong> ITR filing deadline is typically July 31 each year for individual taxpayers (unless extended by the government). File on time to avoid penalties.</span>
+      </div>
+      <div class="guide-layout">
+        <div>
+          <div class="guide-panel-header">
+            <h3 style="font-family:var(--font-display);font-size:20px;font-weight:800;color:var(--navy);">📊 How to File ITR Online</h3>
+            <span class="gph-badge">10 Steps</span>
+          </div>
+          <div class="steps-list">
+            <div class="step-row reveal"><div class="step-num">1</div><div class="step-text"><strong>Register on the e-Filing Portal</strong><span>Go to <em>incometax.gov.in</em>. Click "Register" and enter your PAN number to create an account.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">2</div><div class="step-text"><strong>Log In to Your Account</strong><span>Enter your PAN (User ID) and password. Complete the OTP verification sent to your registered mobile/email.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">3</div><div class="step-text"><strong>Link Aadhaar with PAN</strong><span>Go to "Link Aadhaar" from the dashboard. Enter your Aadhaar number to link both (required for filing).</span></div></div>
+            <div class="step-row reveal"><div class="step-num">4</div><div class="step-text"><strong>Check Annual Information Statement</strong><span>Go to "AIS" to see pre-filled income data from your employer, bank, etc. — it helps verify your earnings.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">5</div><div class="step-text"><strong>Click "File Income Tax Return"</strong><span>From the dashboard, select "e-File" → "Income Tax Returns" → "File Income Tax Return".</span></div></div>
+            <div class="step-row reveal"><div class="step-num">6</div><div class="step-text"><strong>Select Assessment Year</strong><span>Choose the correct Assessment Year (e.g., AY 2025-26 for income earned in FY 2024-25).</span></div></div>
+            <div class="step-row reveal"><div class="step-num">7</div><div class="step-text"><strong>Select ITR Form</strong><span>Most salaried individuals use ITR-1 (for income up to ₹50L, 1 house, no business income). Select accordingly.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">8</div><div class="step-text"><strong>Pre-fill and Verify Income Details</strong><span>The portal auto-fills income data from your Form 16 and AIS. Verify all entries — salary, TDS, deductions (80C, 80D), etc.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">9</div><div class="step-text"><strong>Review Tax Payable / Refund</strong><span>The system automatically calculates your tax. If you have a refund, ensure your bank account is pre-validated for credit.</span></div></div>
+            <div class="step-row reveal"><div class="step-num">10</div><div class="step-text"><strong>e-Verify Your Return</strong><span>After submission, e-verify via Aadhaar OTP, net banking, or bank ATM. Without verification, ITR is not complete.</span></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="guide-side-box">
+            <h4>📋 Documents Needed</h4>
+            <div class="req-list">
+              <div class="req-item"><span class="req-icon">🪪</span> PAN Card Number</div>
+              <div class="req-item"><span class="req-icon">📄</span> Form 16 from employer</div>
+              <div class="req-item"><span class="req-icon">🏦</span> Bank account statement / Form 26AS</div>
+              <div class="req-item"><span class="req-icon">🏠</span> Home loan certificate (if applicable)</div>
+              <div class="req-item"><span class="req-icon">💊</span> Health insurance premium receipt (80D)</div>
+              <div class="req-item"><span class="req-icon">📱</span> Aadhaar-linked mobile for e-Verify</div>
+            </div>
+            <div class="tip-box">
+              <strong>🆓 No Cost:</strong> Filing ITR on the official portal is 100% free. Beware of third-party websites that charge fees — always use incometax.gov.in.
+            </div>
+            <a href="https://incometax.gov.in" target="_blank" class="official-link" style="display:flex;justify-content:center;margin-top:16px;">🔗 Income Tax Portal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end section-inner -->
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="section bg-off">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">Compare Platforms</div>
+      <h2 class="section-title">Platform <span class="hl">Comparison</span></h2>
+      <p class="section-desc">A quick side-by-side comparison of the major government digital platforms to help you choose the right one.</p>
+    </div>
+    <div style="overflow-x:auto;" class="reveal">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>📁 DigiLocker</th>
+            <th>📱 UMANG</th>
+            <th>🪪 myAadhaar</th>
+            <th>💳 BBPS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Free to Use</strong></td><td class="ck">✓ Free</td><td class="ck">✓ Free</td><td class="ck">✓ Free*</td><td class="ck">✓ Free</td></tr>
+          <tr><td><strong>Mobile App</strong></td><td class="ck">✓ iOS &amp; Android</td><td class="ck">✓ iOS &amp; Android</td><td class="cx">✗ Web only</td><td class="ck">✓ Via BBPS apps</td></tr>
+          <tr><td><strong>Aadhaar Required</strong></td><td class="ck">✓ For setup</td><td class="cx">✗ Optional</td><td class="ck">✓ Yes</td><td class="cx">✗ Not required</td></tr>
+          <tr><td><strong>Document Storage</strong></td><td class="ck">✓ 1 GB</td><td class="cx">✗ No</td><td class="cx">✗ No</td><td class="cx">✗ No</td></tr>
+          <tr><td><strong>Bill Payments</strong></td><td class="cx">✗ No</td><td class="ck">✓ Via BBPS</td><td class="cx">✗ No</td><td class="ck">✓ Main feature</td></tr>
+          <tr><td><strong>Government Services</strong></td><td class="cx">✗ Docs only</td><td class="ck">✓ 800+</td><td class="ck">✓ Aadhaar only</td><td class="ck">✓ Bill services</td></tr>
+          <tr><td><strong>Language Support</strong></td><td>English, Hindi</td><td>13 Languages</td><td>English, Hindi</td><td>Depends on app</td></tr>
+          <tr><td><strong>Legally Valid Docs</strong></td><td class="ck">✓ Yes</td><td class="cx">✗ N/A</td><td class="ck">✓ e-Aadhaar valid</td><td class="cx">✗ N/A</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section bg-navy">
+  <div class="section-inner" style="text-align:center;">
+    <div class="section-tag" style="background:rgba(255,255,255,0.15);color:rgba(255,255,255,0.9)">Ready to Start?</div>
+    <h2 class="section-title" style="color:var(--white);max-width:600px;margin:0 auto 16px;">Still Have Questions?</h2>
+    <p class="section-desc" style="margin-bottom:36px;">Our FAQ section on the home page answers common questions, or you can send us your question through the Feedback form.</p>
+    <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;">
+      <a href="services.html" class="btn-primary">🛠️ View All Services</a>
+      <a href="contact.html" class="btn-ghost">💬 Ask a Question</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-brand-logo"><strong>🪷 Digital India</strong><small>Awareness Portal</small></div>
+      <p>An educational initiative to help Indian citizens understand and use government digital services effectively.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <a href="index.html">Home</a><a href="about.html">About Digital India</a>
+      <a href="services.html">Government Services</a><a href="guide.html">Step-by-Step Guide</a>
+      <a href="contact.html">Feedback</a>
+    </div>
+    <div class="footer-col">
+      <h5>Official Portals</h5>
+      <a href="https://www.india.gov.in" target="_blank">India.gov.in</a>
+      <a href="https://digilocker.gov.in" target="_blank">DigiLocker</a>
+      <a href="https://web.umang.gov.in" target="_blank">UMANG App</a>
+      <a href="https://uidai.gov.in" target="_blank">UIDAI – Aadhaar</a>
+      <a href="https://www.npci.org.in" target="_blank">NPCI</a>
+    </div>
+    <div class="footer-col">
+      <h5>More Services</h5>
+      <a href="https://incometax.gov.in" target="_blank">Income Tax e-Filing</a>
+      <a href="https://passportindia.gov.in" target="_blank">Passport Seva</a>
+      <a href="https://abdm.gov.in" target="_blank">Ayushman Bharat DM</a>
+      <a href="https://epfindia.gov.in" target="_blank">EPFO Services</a>
+      <a href="https://www.mygov.in" target="_blank">MyGov India</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2025 Digital India Awareness Portal. Made with 🇮🇳 for every Indian citizen.</span>
+    <span>Disclaimer: This is an <a href="#">educational awareness site</a>, not an official government portal.</span>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

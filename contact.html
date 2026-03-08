@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback – Digital India Awareness Portal</title>
+  <meta name="description" content="Share your feedback about Indian government digital services." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇮🇳</text></svg>" />
+  <style>
+    /* Star rating */
+    .star-row { display: flex; gap: 6px; margin-top: 6px; }
+    .star-row input[type="radio"] { display: none; }
+    .star-row label {
+      font-size: 28px;
+      cursor: pointer;
+      color: #DDE3F0;
+      transition: color 0.15s;
+    }
+    .star-row input[type="radio"]:checked ~ label,
+    .star-row label:hover,
+    .star-row label:hover ~ label { color: #F6C000; }
+    .star-row { flex-direction: row-reverse; }
+    .star-row label:hover,
+    .star-row label:hover ~ label,
+    .star-row input:checked ~ label { color: #F6C000; }
+    /* Checkbox group */
+    .check-group { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: var(--transition);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .check-item:hover { border-color: var(--navy); background: var(--navy-pale); }
+    .check-item input[type="checkbox"] { accent-color: var(--navy); width: 17px; height: 17px; }
+    /* Contact info box */
+    .contact-hero-strip {
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      margin-bottom: 32px;
+      color: var(--white);
+    }
+    .contact-hero-strip h3 { font-family: var(--font-display); font-size: 22px; font-weight: 800; margin-bottom: 10px; }
+    .contact-hero-strip p { font-size: 14px; color: rgba(255,255,255,0.78); line-height: 1.75; }
+    /* Why feedback matters */
+    .why-list { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+    .why-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 14px;
+      color: var(--text-muted);
+      padding: 14px 16px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    .why-item .w-ico { font-size: 20px; flex-shrink: 0; }
+    .why-item strong { display: block; font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 2px; }
+    /* Character counter */
+    .char-counter { font-size: 12px; color: var(--text-muted); text-align: right; margin-top: 4px; }
+    .char-counter.warn { color: var(--saffron-dark); }
+    /* Range input */
+    .range-wrap { display: flex; align-items: center; gap: 14px; }
+    .range-wrap input[type="range"] { flex: 1; accent-color: var(--navy); }
+    .range-val {
+      min-width: 36px;
+      height: 36px;
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .range-labels { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-muted); margin-top: 4px; }
+  </style>
+</head>
+<body>
+
+<div class="tricolor-bar"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-emblem">🪷</div>
+      <div class="nav-brand-text">
+        <strong>Digital India</strong>
+        <small>Awareness Portal</small>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Digital India</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="guide.html">Step-by-Step Guide</a></li>
+      <li><a href="contact.html" class="nav-cta-btn active">Feedback</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav-overlay" id="mobileNav">
+  <a href="index.html">🏠 Home</a>
+  <a href="about.html">ℹ️ About Digital India</a>
+  <a href="services.html">🛠️ Services</a>
+  <a href="guide.html">📋 Step-by-Step Guide</a>
+  <a href="contact.html" class="mob-cta">💬 Give Feedback</a>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="ph-tag">💬 We'd Love to Hear from You</div>
+    <h1>Share Your Feedback</h1>
+    <p>Help us understand how Indian citizens use digital government services — your feedback shapes better awareness resources for all.</p>
+  </div>
+</div>
+<div class="breadcrumb">
+  <div class="bc-inner"><a href="index.html">Home</a> › Feedback</div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section class="section">
+  <div class="section-inner">
+    <div class="contact-layout">
+
+      <!-- Left Column: Info -->
+      <div>
+        <div class="contact-hero-strip reveal">
+          <h3>🇮🇳 Your Voice Matters</h3>
+          <p>This awareness portal is built for every Indian citizen. Tell us about your experience with government digital services — what's working, what's confusing, and how we can explain things better.</p>
+        </div>
+
+        <div class="why-list reveal">
+          <div class="why-item">
+            <span class="w-ico">📊</span>
+            <div>
+              <strong>Improve Awareness Content</strong>
+              Your feedback helps us identify which services need better explanation and which guides are most useful.
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="w-ico">🌍</span>
+            <div>
+              <strong>Reach More Citizens</strong>
+              Understanding common challenges helps us create content that is more accessible — especially for first-time users.
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="w-ico">🔧</span>
+            <div>
+              <strong>Fix What's Broken</strong>
+              If a guide is unclear or a step is wrong, your report helps us fix it quickly so it doesn't confuse others.
+            </div>
+          </div>
+          <div class="why-item">
+            <span class="w-ico">🔒</span>
+            <div>
+              <strong>Your Privacy is Protected</strong>
+              We do not collect Aadhaar, PAN, or any sensitive personal information. Only your name and email are collected.
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Info Cards -->
+        <h4 style="font-family:var(--font-display);font-size:16px;font-weight:700;color:var(--navy);margin:28px 0 14px;">📬 Other Ways to Reach Us</h4>
+        <div class="c-info-cards">
+          <div class="c-info reveal">
+            <span class="c-info-ico">📧</span>
+            <div>
+              <strong>Email</strong>
+              <span>awareness@digitalindia.example.in</span>
+            </div>
+          </div>
+          <div class="c-info reveal">
+            <span class="c-info-ico">📞</span>
+            <div>
+              <strong>Helpline (Digital India)</strong>
+              <span>1800-111-555 (Toll Free, 9 AM – 6 PM)</span>
+            </div>
+          </div>
+          <div class="c-info reveal">
+            <span class="c-info-ico">🏛️</span>
+            <div>
+              <strong>Official Grievance</strong>
+              <span>pgportal.gov.in — for service complaints</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Form -->
+      <div class="reveal">
+        <div class="form-card">
+          <h3>📝 Feedback Form</h3>
+
+          <!-- The Form -->
+          <form id="feedbackForm" novalidate>
+
+            <!-- Name & Email Row -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Full Name <span class="req">*</span></label>
+                <input type="text" id="fname" placeholder="e.g. Ramesh Kumar" autocomplete="name" />
+                <div class="err-msg" id="fnameErr"></div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input type="email" id="email" placeholder="e.g. ramesh@email.com" autocomplete="email" />
+                <div class="err-msg" id="emailErr"></div>
+              </div>
+            </div>
+
+            <!-- Phone & State Row -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Mobile Number <span style="color:var(--text-muted);font-weight:400;">(Optional)</span></label>
+                <input type="tel" id="phone" placeholder="10-digit mobile number" maxlength="10" autocomplete="tel" />
+                <div class="err-msg" id="phoneErr"></div>
+              </div>
+              <div class="form-group">
+                <label for="state">State / UT <span class="req">*</span></label>
+                <select id="state">
+                  <option value="">— Select your state —</option>
+                  <option>Andhra Pradesh</option><option>Arunachal Pradesh</option>
+                  <option>Assam</option><option>Bihar</option><option>Chhattisgarh</option>
+                  <option>Goa</option><option>Gujarat</option><option>Haryana</option>
+                  <option>Himachal Pradesh</option><option>Jharkhand</option>
+                  <option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option>
+                  <option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option>
+                  <option>Mizoram</option><option>Nagaland</option><option>Odisha</option>
+                  <option>Punjab</option><option>Rajasthan</option><option>Sikkim</option>
+                  <option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option>
+                  <option>Uttar Pradesh</option><option>Uttarakhand</option>
+                  <option>West Bengal</option>
+                  <option>Delhi (NCT)</option><option>Jammu &amp; Kashmir</option>
+                  <option>Ladakh</option><option>Puducherry</option>
+                  <option>Chandigarh</option><option>Others / Union Territory</option>
+                </select>
+                <div class="err-msg" id="stateErr"></div>
+              </div>
+            </div>
+
+            <!-- Service Used -->
+            <div class="form-group">
+              <label for="service">Which Digital Service Are You Reviewing? <span class="req">*</span></label>
+              <select id="service">
+                <option value="">— Select a service —</option>
+                <option value="digilocker">📁 DigiLocker</option>
+                <option value="umang">📱 UMANG App</option>
+                <option value="aadhaar">🪪 Aadhaar / myAadhaar (UIDAI)</option>
+                <option value="bbps">💳 Online Bill Payment (BBPS)</option>
+                <option value="itr">📊 Income Tax e-Filing</option>
+                <option value="passport">✈️ Passport Seva</option>
+                <option value="health">🏥 Ayushman Bharat / ABDM</option>
+                <option value="education">🎓 Education Portals (DIKSHA/SWAYAM)</option>
+                <option value="certificates">📜 Online Certificates (e-Seva)</option>
+                <option value="general">🌐 General / This Website</option>
+              </select>
+              <div class="err-msg" id="serviceErr"></div>
+            </div>
+
+            <!-- Experience Level -->
+            <div class="form-group">
+              <label>How easy was it to use the service?</label>
+              <div class="range-wrap" id="rangeWrap">
+                <input type="range" id="difficulty" min="1" max="5" value="3"
+                  oninput="document.getElementById('rangeDisplay').textContent=this.value" />
+                <div class="range-val" id="rangeDisplay">3</div>
+              </div>
+              <div class="range-labels"><span>Very Difficult 😓</span><span>Moderate 😐</span><span>Very Easy 😊</span></div>
+            </div>
+
+            <!-- Rating -->
+            <div class="form-group">
+              <label>Overall Rating <span class="req">*</span></label>
+              <div class="star-row" id="starRow">
+                <input type="radio" name="rating" id="r5" value="5"><label for="r5" title="5 stars">★</label>
+                <input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4 stars">★</label>
+                <input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3 stars">★</label>
+                <input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2 stars">★</label>
+                <input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1 star">★</label>
+              </div>
+              <div class="err-msg" id="ratingErr"></div>
+            </div>
+
+            <!-- Services Used Checkboxes -->
+            <div class="form-group">
+              <label>Which services have you personally used? <span style="color:var(--text-muted);font-weight:400;">(Select all that apply)</span></label>
+              <div class="check-group">
+                <label class="check-item"><input type="checkbox" name="used" value="digilocker" /> 📁 DigiLocker</label>
+                <label class="check-item"><input type="checkbox" name="used" value="umang" /> 📱 UMANG App</label>
+                <label class="check-item"><input type="checkbox" name="used" value="aadhaar" /> 🪪 Aadhaar / UIDAI Portal</label>
+                <label class="check-item"><input type="checkbox" name="used" value="upi" /> 💸 UPI / BHIM Payments</label>
+                <label class="check-item"><input type="checkbox" name="used" value="itr" /> 📊 Income Tax e-Filing</label>
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="message">Your Feedback / Suggestion <span class="req">*</span></label>
+              <textarea id="message" placeholder="Tell us about your experience — what was easy, what was confusing, and what could be improved..." maxlength="1000"
+                oninput="updateCounter(this)"></textarea>
+              <div class="char-counter" id="msgCounter">0 / 1000 characters (minimum 20)</div>
+              <div class="err-msg" id="messageErr"></div>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="form-submit">Submit Feedback 🇮🇳</button>
+
+          </form>
+
+          <!-- Success State -->
+          <div class="success-toast" id="successToast">
+            <span class="success-ico">🎉</span>
+            <h4>Thank You, <span class="s-name"></span>!</h4>
+            <p>Your feedback has been submitted successfully.<br>
+            We'll be in touch at <strong><span class="s-email"></span></strong><br>
+            <br>
+            <span style="font-size:13px;color:var(--text-muted);">Your input helps make Digital India better for all 1.4 billion Indians.</span></p>
+            <a href="index.html" class="btn-blue" style="margin-top:16px;">← Back to Home</a>
+          </div>
+
+        </div><!-- end form-card -->
+      </div><!-- end right column -->
+    </div><!-- end contact-layout -->
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="section bg-off">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">Common Questions</div>
+      <h2 class="section-title">Frequently Asked <span class="hl">Questions</span></h2>
+      <p class="section-desc">Quick answers to the most common questions about Indian government digital services.</p>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-item reveal">
+        <div class="faq-q">Is this an official Government of India website? <span class="faq-ico">+</span></div>
+        <div class="faq-a">No. This is an educational awareness portal created to help citizens understand and navigate official government digital services. We are not affiliated with or endorsed by the Government of India. For official services, always use india.gov.in or the specific official portal.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">My DigiLocker documents are not showing. What should I do? <span class="faq-ico">+</span></div>
+        <div class="faq-a">Some documents take 24-48 hours to appear after Aadhaar linking. Try refreshing by going to "Issued Documents" and clicking "Fetch". If documents still don't appear, check that your mobile number is correctly linked to Aadhaar on myaadhaar.uidai.gov.in. For persistent issues, contact DigiLocker helpdesk at 1800-3000-3468.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">Can I use UMANG app without Aadhaar? <span class="faq-ico">+</span></div>
+        <div class="faq-a">Yes! You can register on UMANG using just your mobile number and set an MPIN. Aadhaar is not required for UMANG registration. However, some specific services within UMANG (like Aadhaar-based services or EPFO with Aadhaar-seeded UAN) may require your Aadhaar details when you access those particular services.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">I received a suspicious call asking for my Aadhaar OTP. What should I do? <span class="faq-ico">+</span></div>
+        <div class="faq-a">This is a fraud attempt. NEVER share your Aadhaar OTP, DigiLocker PIN, or bank OTP with anyone — including people claiming to be from government departments. UIDAI, DigiLocker, and government staff will NEVER call and ask for OTPs. If you receive such calls, report them to the cybercrime helpline at 1930 or cybercrime.gov.in.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">How do I find the nearest Common Service Centre (CSC) for help? <span class="faq-ico">+</span></div>
+        <div class="faq-a">Visit locator.csccloud.in or search "CSC Locator" online to find the nearest Common Service Centre in your village or city. CSCs offer assistance with DigiLocker, Aadhaar, bill payments, government forms, and more — often in local languages. Many CSCs also help senior citizens and those unfamiliar with technology.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">My Aadhaar OTP is not coming. What should I do? <span class="faq-ico">+</span></div>
+        <div class="faq-a">First, check that your SIM is active and has network signal. Check if your mobile number is registered with UIDAI — you can verify at myaadhaar.uidai.gov.in. If your number is not registered or is outdated, visit your nearest Aadhaar Seva Kendra (with biometrics) to update your mobile number in person. OTPs expire in 10 minutes, so act promptly.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-brand-logo"><strong>🪷 Digital India</strong><small>Awareness Portal</small></div>
+      <p>An educational initiative to help Indian citizens understand and use government digital services effectively.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <a href="index.html">Home</a><a href="about.html">About Digital India</a>
+      <a href="services.html">Government Services</a><a href="guide.html">Step-by-Step Guide</a>
+      <a href="contact.html">Feedback</a>
+    </div>
+    <div class="footer-col">
+      <h5>Official Portals</h5>
+      <a href="https://www.india.gov.in" target="_blank">India.gov.in</a>
+      <a href="https://digilocker.gov.in" target="_blank">DigiLocker</a>
+      <a href="https://web.umang.gov.in" target="_blank">UMANG App</a>
+      <a href="https://uidai.gov.in" target="_blank">UIDAI – Aadhaar</a>
+      <a href="https://www.npci.org.in" target="_blank">NPCI</a>
+    </div>
+    <div class="footer-col">
+      <h5>More Services</h5>
+      <a href="https://incometax.gov.in" target="_blank">Income Tax e-Filing</a>
+      <a href="https://passportindia.gov.in" target="_blank">Passport Seva</a>
+      <a href="https://abdm.gov.in" target="_blank">Ayushman Bharat DM</a>
+      <a href="https://epfindia.gov.in" target="_blank">EPFO Services</a>
+      <a href="https://www.mygov.in" target="_blank">MyGov India</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2025 Digital India Awareness Portal. Made with 🇮🇳 for every Indian citizen.</span>
+    <span>Disclaimer: This is an <a href="#">educational awareness site</a>, not an official government portal.</span>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+<script>
+  // Character counter for textarea
+  function updateCounter(el) {
+    const count = el.value.length;
+    const counter = document.getElementById('msgCounter');
+    counter.textContent = count + ' / 1000 characters (minimum 20)';
+    counter.classList.toggle('warn', count > 900);
+  }
+
+  // Star rating: validate hidden input
+  document.querySelectorAll('.star-row input[type="radio"]').forEach(r => {
+    r.addEventListener('change', () => {
+      // Clear error on selection
+      const err = document.getElementById('ratingErr');
+      if (err) { err.classList.remove('show'); }
+      const firstR = document.querySelector('.star-row input');
+      if (firstR) firstR.classList.remove('err');
+    });
+  });
+</script>
+</body>
+</html>
